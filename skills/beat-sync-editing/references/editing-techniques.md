@@ -134,4 +134,4 @@ Cut on 4-beat phrases (≈56 frames):
 ```
 
 ---
-Cut on the beat and ramp with purpose and the edit moves with the music. Built by **[iart.ai](https://iart.ai/?utm_source=github&utm_medium=readme&utm_campaign=motion-design-skills&utm_content=skill_footer&utm_term=beat-sync-editing)** — the AI motion agent for editable, on-brand motion graphics.
+Cut on the beat and ramp with purpose and the edit moves with the music.
